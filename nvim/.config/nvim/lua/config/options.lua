@@ -1,13 +1,14 @@
 local opt = vim.opt
 
+opt.messagesopt:append("timeout:4500,maxheight:50")
+
 require('vim._core.ui2').enable({
   enable = true,
   msg = {
-    target = "cmd",
-    paper = { height = 0.5 },
+    targets = "cmd",
+    pager = { height = 0.5 },
     dialog = { height = 0.5 },
-    cmd = { height = 0.5 },
-    msg = { height = 0.5, timeout = 04500 },
+    msg = { height = 0.5 },
   }
 })
 
