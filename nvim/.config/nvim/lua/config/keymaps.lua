@@ -56,7 +56,13 @@ map("n", "<leader>bb", "<cmd>e #<cr>", { desc = "Switch to Other Buffer" })
 map("n", "<leader>`", "<cmd>e #<cr>", { desc = "Switch to Other Buffer" })
 
 -- Clear search with <esc>
-map({ "i", "n" }, "<esc>", "<cmd>noh<cr><esc>", { desc = "Escape and Clear hlsearch" })
+-- map({ "i", "n" }, "<esc>", "<cmd>noh<cr><esc>", { desc = "Escape and Clear hlsearch" })
+-- as of vim 0.13 this clears multicursor selection since ctrl-L already used to navigate
+vim.keymap.set('n', '<Esc>', function()
+  local mc_ns = vim.api.nvim_create_namespace('nvim.multicursor')
+  vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
+  vim.cmd('nohlsearch')
+end, { desc = 'Clear multicursors and search highlight' })
 
 -- Clear search, diff update and redraw
 -- taken from runtime/lua/_editor.lua
