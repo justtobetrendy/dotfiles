@@ -82,6 +82,13 @@ git clone https://github.com/justtobetrendy/dotfiles.git
 - [lazydocker](https://github.com/jesseduffield/lazydocker) via homebrew
 - [yazi](https://github.com/sxyazi/yazi)
  
+### speech-to-text
+
+- [Handy](https://handy.computer/) offline speech-to-text
+  - install `wtype` for Wayland virtual input
+  - in Handy settings set **Paste method** to `Direct` and **Typing tool** to `wtype`
+  - toggle transcription with `Hyper + S` (`Ctrl + Super + Alt + Shift + S`) on Hyprland (see `README-ARCH.md` for Arch install)
+
 ### GTK Themes
 
 - Install nwg-look `sudo pacman -S nwg-look gtk-engine-murrine gnome-themes-extra sassc`

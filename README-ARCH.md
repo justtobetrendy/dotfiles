@@ -128,6 +128,20 @@ paru -S waypaper
 sudo pacman -S quickshell unixodbc
 ```
 
+## handy
+
+Install [Handy](https://handy.computer/) from the AUR and `wtype` (Wayland virtual input tool required for typing/pasting)
+
+```bash
+paru -S handy-bin wtype
+```
+
+Configure Handy:
+- set **Paste method** to `Direct`
+- set **Typing tool** to `wtype`
+
+In Hyprland, toggle transcription with `Hyper + S` (`Ctrl + Super + Alt + Shift + S`). The keybind is in `hyprland.lua` because Hyprland does not pass global shortcuts directly to Handy.
+
 ## other apps
 
 ```bash

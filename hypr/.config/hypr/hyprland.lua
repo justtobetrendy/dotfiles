@@ -224,6 +224,9 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 local shiftMod = "SUPER + SHIFT"
 local hyprMod = "CONTROL + SUPER + ALT + SHIFT"
 
+-- Toggle transcription with Hyper S, (hyprland will not pass global shortcuts to handy thus we need to configure it here)
+hl.bind(hyprMod .. " + S", hl.dsp.exec_cmd('handy --toggle-transcription'))
+
 hl.bind(hyprMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(hyprMod .. " + T", hl.dsp.exec_cmd(terminal))
 hl.bind(hyprMod .. " + W", hl.dsp.exec_cmd('waypaper')) -- NOT WORKING ?
